@@ -12,3 +12,11 @@ C:\Praca\4p\SymulatorUla\obj\Debug\net9.0\refint\SymulatorUla.dll
 C:\Praca\4p\SymulatorUla\obj\Debug\net9.0\SymulatorUla.pdb
 C:\Praca\4p\SymulatorUla\obj\Debug\net9.0\SymulatorUla.genruntimeconfig.cache
 C:\Praca\4p\SymulatorUla\obj\Debug\net9.0\ref\SymulatorUla.dll
+C:\Users\devdb\Documents\GitHub\UltimatumKubaMaksPszczola\SymulatorUla\obj\Debug\net9.0\SymulatorUla.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\devdb\Documents\GitHub\UltimatumKubaMaksPszczola\SymulatorUla\obj\Debug\net9.0\SymulatorUla.AssemblyInfoInputs.cache
+C:\Users\devdb\Documents\GitHub\UltimatumKubaMaksPszczola\SymulatorUla\obj\Debug\net9.0\SymulatorUla.AssemblyInfo.cs
+C:\Users\devdb\Documents\GitHub\UltimatumKubaMaksPszczola\SymulatorUla\obj\Debug\net9.0\SymulatorUla.csproj.CoreCompileInputs.cache
+C:\Users\devdb\Documents\GitHub\UltimatumKubaMaksPszczola\SymulatorUla\obj\Debug\net9.0\SymulatorUla.sourcelink.json
+C:\Users\devdb\Documents\GitHub\UltimatumKubaMaksPszczola\SymulatorUla\obj\Debug\net9.0\SymulatorUla.dll
+C:\Users\devdb\Documents\GitHub\UltimatumKubaMaksPszczola\SymulatorUla\obj\Debug\net9.0\refint\SymulatorUla.dll
+C:\Users\devdb\Documents\GitHub\UltimatumKubaMaksPszczola\SymulatorUla\obj\Debug\net9.0\SymulatorUla.pdb

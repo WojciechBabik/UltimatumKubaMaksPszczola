@@ -1,6 +1,4 @@
-﻿using BeeHiveSimulator.Models;
-using System;
-using System.Xml.Linq;
+﻿using System;
 
 namespace BeeHiveSimulator.Models
 {
@@ -8,14 +6,14 @@ namespace BeeHiveSimulator.Models
     {
         public string Name { get; set; }
         public int Age { get; set; }
-        public int DailyHoneyConsumption  { get; set; }
-        public bool IsAlive { get; set; }
+        public int DailyHoneyConsumption { get; set; }
+        public bool IsAlive { get; set; } = true;
 
         public Bee(string name, int age, int honeyConsumption)
         {
             Name = name;
             Age = age;
-
+            DailyHoneyConsumption = honeyConsumption;
         }
 
         public abstract void DoDailyWork(Hive hive);
@@ -25,19 +23,5 @@ namespace BeeHiveSimulator.Models
         {
             Age++;
         }
-
     }
-
-    
-
-
-
-
 }
-
-
-
-
-
-
-

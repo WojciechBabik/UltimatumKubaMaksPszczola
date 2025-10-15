@@ -23,4 +23,26 @@ namespace BeeHiveSimulator.Models
             for (int i = 1; i <= 5; i++) Bees.Add(new Guard($"G{i:000}", Random.Next(1, 11)));
         }
 
+        public void PassDay()
+        {
+            Console.WriteLine($"=== DZIEŃ {Day} ===");
+            foreach (var bee in Bees.Where(b => b.IsAlive)) bee.DoDailyWork(this);
+            ConvertNectarToHoney();
+            JsonLogger.LogEvent(Day, $"Podsumowanie dnia {Day}");
+            Day++;
+            if (Day > 30) IsAlive = false;
+        }
+
+        public void ConvertNectarToHoney()
+        {
+            HoneyStored += NectarCollected;
+            NectarCollected = 0;
+        }
+
+        public void Log(string message)
+        {
+            Console.WriteLine(message);
+            JsonLogger.LogEvent(Day, message);
+        }
     }
+}
