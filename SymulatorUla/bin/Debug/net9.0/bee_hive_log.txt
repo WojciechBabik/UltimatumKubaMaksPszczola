@@ -1,0 +1,55 @@
+[2025-10-15 12:42:54] DZIEŃ 1: Królowa (Q001): Złożyła 35 jaj.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W001): Zebrała 103 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W002): Zebrała 90 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W003): Zebrała 78 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W004): Zebrała 149 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W005): Zebrała 81 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W006): Zebrała 70 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W007): Zebrała 88 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W008): Zebrała 145 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W009): Zebrała 172 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W010): Zebrała 149 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W011): Zebrała 165 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W012): Zebrała 97 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W013): Zebrała 195 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W014): Zebrała 187 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W015): Zebrała 132 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W016): Zebrała 125 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W017): Zebrała 91 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W018): Zebrała 131 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W019): Zebrała 136 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W020): Zebrała 64 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W021): Zebrała 72 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W022): Zebrała 184 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W023): Zebrała 55 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W024): Zebrała 84 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W025): Zebrała 134 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W026): Zebrała 146 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W027): Zebrała 178 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W028): Zebrała 193 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W029): Zebrała 94 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W030): Zebrała 180 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W031): Zebrała 128 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W032): Zebrała 184 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W033): Zebrała 136 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W034): Zebrała 141 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W035): Zebrała 125 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W036): Zebrała 57 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W037): Zebrała 73 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W038): Zebrała 173 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W039): Zebrała 133 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Robotnica (W040): Zebrała 145 nektaru.
+[2025-10-15 12:42:54] DZIEŃ 1: Truteń (D001): Opiekuje się młodymi.
+[2025-10-15 12:42:54] DZIEŃ 1: Truteń (D002): Opiekuje się młodymi.
+[2025-10-15 12:42:54] DZIEŃ 1: Truteń (D003): Opiekuje się młodymi.
+[2025-10-15 12:42:54] DZIEŃ 1: Truteń (D004): Opiekuje się młodymi.
+[2025-10-15 12:42:54] DZIEŃ 1: Truteń (D005): Opiekuje się młodymi.
+[2025-10-15 12:42:54] DZIEŃ 1: Truteń (D006): Opiekuje się młodymi.
+[2025-10-15 12:42:54] DZIEŃ 1: Truteń (D007): Opiekuje się młodymi.
+[2025-10-15 12:42:54] DZIEŃ 1: Truteń (D008): Opiekuje się młodymi.
+[2025-10-15 12:42:54] DZIEŃ 1: Strażniczka (G001): Patroluje wejście.
+[2025-10-15 12:42:54] DZIEŃ 1: Strażniczka (G002): Patroluje wejście.
+[2025-10-15 12:42:54] DZIEŃ 1: Strażniczka (G003): Patroluje wejście.
+[2025-10-15 12:42:54] DZIEŃ 1: Strażniczka (G004): Patroluje wejście.
+[2025-10-15 12:42:54] DZIEŃ 1: Strażniczka (G005): Patroluje wejście.
+[2025-10-15 12:42:54] DZIEŃ 1: Podsumowanie dnia 1

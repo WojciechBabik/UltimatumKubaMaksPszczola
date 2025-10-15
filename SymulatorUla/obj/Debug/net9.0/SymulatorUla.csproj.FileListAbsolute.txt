@@ -1,0 +1,14 @@
+C:\Praca\4p\SymulatorUla\bin\Debug\net9.0\SymulatorUla.exe
+C:\Praca\4p\SymulatorUla\bin\Debug\net9.0\SymulatorUla.deps.json
+C:\Praca\4p\SymulatorUla\bin\Debug\net9.0\SymulatorUla.runtimeconfig.json
+C:\Praca\4p\SymulatorUla\bin\Debug\net9.0\SymulatorUla.dll
+C:\Praca\4p\SymulatorUla\bin\Debug\net9.0\SymulatorUla.pdb
+C:\Praca\4p\SymulatorUla\obj\Debug\net9.0\SymulatorUla.GeneratedMSBuildEditorConfig.editorconfig
+C:\Praca\4p\SymulatorUla\obj\Debug\net9.0\SymulatorUla.AssemblyInfoInputs.cache
+C:\Praca\4p\SymulatorUla\obj\Debug\net9.0\SymulatorUla.AssemblyInfo.cs
+C:\Praca\4p\SymulatorUla\obj\Debug\net9.0\SymulatorUla.csproj.CoreCompileInputs.cache
+C:\Praca\4p\SymulatorUla\obj\Debug\net9.0\SymulatorUla.dll
+C:\Praca\4p\SymulatorUla\obj\Debug\net9.0\refint\SymulatorUla.dll
+C:\Praca\4p\SymulatorUla\obj\Debug\net9.0\SymulatorUla.pdb
+C:\Praca\4p\SymulatorUla\obj\Debug\net9.0\SymulatorUla.genruntimeconfig.cache
+C:\Praca\4p\SymulatorUla\obj\Debug\net9.0\ref\SymulatorUla.dll
