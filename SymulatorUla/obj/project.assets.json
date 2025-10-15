@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Praca\\4p\\SymulatorUla\\SymulatorUla.csproj",
+      "projectUniqueName": "C:\\Users\\devdb\\Documents\\GitHub\\UltimatumKubaMaksPszczola\\SymulatorUla\\SymulatorUla.csproj",
       "projectName": "SymulatorUla",
-      "projectPath": "C:\\Praca\\4p\\SymulatorUla\\SymulatorUla.csproj",
+      "projectPath": "C:\\Users\\devdb\\Documents\\GitHub\\UltimatumKubaMaksPszczola\\SymulatorUla\\SymulatorUla.csproj",
       "packagesPath": "C:\\Users\\devdb\\.nuget\\packages\\",
-      "outputPath": "C:\\Praca\\4p\\SymulatorUla\\obj\\",
+      "outputPath": "C:\\Users\\devdb\\Documents\\GitHub\\UltimatumKubaMaksPszczola\\SymulatorUla\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
